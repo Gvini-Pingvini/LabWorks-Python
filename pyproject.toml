@@ -6,7 +6,7 @@ authors = [
     {name = "Егоровский Константин",email = "kardan.bet@gmail.com"}
 ]
 readme = "README.md"
-requires-python = "3.12.14"
+requires-python = "==3.12.14"
 dependencies = [
     "pandas (>=3.1.2,<4.0.0)",
     "polars (>=2.2.0,<3.0.0)",
