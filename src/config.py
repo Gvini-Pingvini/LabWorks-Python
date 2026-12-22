@@ -1,3 +1,5 @@
+"""Шаг 10. Схема для Poseidon, USGS и каталога извержений."""
+
 import codecs
 from datetime import datetime
 from pathlib import Path
